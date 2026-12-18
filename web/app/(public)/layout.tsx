@@ -2,6 +2,8 @@ import SerendipItLogo from "@/components/public/SerendipItLogo";
 import PostListViewIcon from "@/components/public/PostListViewIcon";
 import ThemeMoonIcon from "@/components/public/ThemeMoonIcon";
 import CategorySidebar from "@/components/public/CategorySidebar";
+import MobileCategoryMenu from "@/components/public/MobileCategoryMenu";
+import MobileHeaderMenu from "@/components/public/MobileHeaderMenu";
 
 export default function PublicLayout({
   children,
@@ -10,8 +12,8 @@ export default function PublicLayout({
 }) {
   return (
     <div className="flex min-h-screen flex-col">
-      <header className="flex h-16 border-b border-[#DCD2F0]">
-        <div className="mx-auto flex w-full max-w-[896px] items-center justify-between">
+      <header className="flex h-[60px] border-b border-[#DCD2F0] md:h-16">
+        <div className="mx-auto flex w-full max-w-[896px] items-center justify-between pl-4 pr-[5px] md:px-0">
           <SerendipItLogo />
           <div className="flex">
             <button className="flex h-11 w-11 items-center justify-center text-[#61577F]">
@@ -20,12 +22,14 @@ export default function PublicLayout({
             <button className="flex h-11 w-11 items-center justify-center text-[#61577F]">
               <ThemeMoonIcon />
             </button>
+            <MobileHeaderMenu />
           </div>
         </div>
       </header>
-      <div className="mx-auto flex w-full max-w-[896px] gap-14 py-8">
+      <MobileCategoryMenu />
+      <div className="mx-auto flex w-full max-w-[896px] flex-1 flex-col gap-14 md:flex-row md:py-8">
         <CategorySidebar />
-        <main className="w-[600px] border border-[#DCD2F0] bg-white">
+        <main className="min-w-0 flex-1 bg-white md:max-w-[600px]">
           {children}
         </main>
       </div>
