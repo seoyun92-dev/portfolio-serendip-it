@@ -1,3 +1,7 @@
 export default function Home() {
-  return <main />;
+  return (
+    <main>
+      <h1>Serendip.IT</h1>
+    </main>
+  );
 }
