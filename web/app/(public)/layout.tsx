@@ -1,6 +1,7 @@
 import SerendipItLogo from "@/components/public/SerendipItLogo";
 import PostListViewIcon from "@/components/public/PostListViewIcon";
 import ThemeMoonIcon from "@/components/public/ThemeMoonIcon";
+import CategorySidebar from "@/components/public/CategorySidebar";
 
 export default function PublicLayout({
   children,
@@ -23,9 +24,7 @@ export default function PublicLayout({
         </div>
       </header>
       <div className="mx-auto flex w-full max-w-[896px] gap-14 py-8">
-        <aside className="w-60 border border-[#DCD2F0] bg-white">
-          카테고리 메뉴
-        </aside>
+        <CategorySidebar />
         <main className="w-[600px] border border-[#DCD2F0] bg-white">
           {children}
         </main>
