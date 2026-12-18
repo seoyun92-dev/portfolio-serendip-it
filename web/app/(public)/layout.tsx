@@ -9,7 +9,7 @@ export default function PublicLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div>
+    <div className="flex min-h-screen flex-col">
       <header className="flex h-16 border-b border-[#DCD2F0]">
         <div className="mx-auto flex w-full max-w-[896px] items-center justify-between">
           <SerendipItLogo />
@@ -29,7 +29,14 @@ export default function PublicLayout({
           {children}
         </main>
       </div>
-      <footer>블로그 정보</footer>
+      <footer className="mt-auto border-t border-[#DCD2F0] pt-[22px] pb-[26px] text-center">
+        <p className="font-heading text-[15px] text-[#6A49B8]">
+          A fortunate discovery, by chance.
+        </p>
+        <p className="mt-1.5 text-xs text-[#61577F]">
+          © 2026 Serendip.IT · serendip-it.seoyun.dev
+        </p>
+      </footer>
     </div>
   );
 }
